@@ -6,8 +6,6 @@
 * SQL has like a stalker obsession with normalization. 
 * SQL is super relational.
 
-![Relational vs Non-Relational Content](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjH55vc39PiAhWIGTQIHQHYAeMQjRx6BAgBEAQ&url=https%3A%2F%2Flennilobel.wordpress.com%2F2015%2F06%2F01%2Frelational-databases-vs-nosql-document-databases%2F&psig=AOvVaw2ioz9xFWXHWWQaXF-HwgNe&ust=1559872410561655)
-
 # NoSQL & MongoDB Go On A Date
 
 * NoSQL is not monogamous - it dates other DBs and generally avoids relations (though you can make one happen).
@@ -20,3 +18,26 @@
 * MongoDB's document model maps to the objects in the application's code.
 * MongoDB has powerful ways to access and analyze data.
 
+This is a snippet of Mongo array indexing code: 
+```db.user.drop();
+
+db.user.save( { name : "eliot" , 
+                tags : [ 
+                    { tag : "a" , added : new Date() } , 
+                    { tag : "b" , added : new Date() } 
+                ]
+              } );
+
+
+db.user.save( { name : "sara" , 
+                tags : [ 
+                    { tag : "a" , added : new Date() } , 
+                    { tag : "c" , added : new Date() } 
+                ]
+              } );
+
+db.user.ensureIndex( { "tags.tag" : 1 } );
+
+print( db.user.find( { "tags.tag" : "a" } ).toArray().tojson( "\n" ) );
+print( tojson( db.user.find( { "tags.tag" : "a" } ).explain() ) );
+```
