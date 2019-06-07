@@ -52,7 +52,7 @@ myDoc.save(function(err) {
   console.log(err.message); // something went wrong
 });
 ```
-** Post Hooks **
+**Post Hooks **
 * post is executed after the hooked method and all of the pre hooks have completed
 * post can take parameters and if there are at least 2, mongoose assumes the second parameter is a next() to call to trigger the next middleware in the sequence
 Ex. 
