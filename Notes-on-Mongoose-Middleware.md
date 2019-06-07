@@ -7,7 +7,8 @@
 **Pre Hooks**
 * execute one after another _when_ each middleware calls next(); 
 * if no next(); then use return pattern to stop execution
-* Example ```var schema = new Schema(..);
+* Example 
+```var schema = new Schema(..);
 schema.pre('save', function(next) {
   if (foo()) {
     console.log('calling next!');
@@ -18,7 +19,7 @@ schema.pre('save', function(next) {
   console.log('after next');
 });
 ```
-*_Errors in Pre-Hooks_
+## _Errors in Pre-Hooks_
 * If a pre hook throws an error, mongoose will not execute either that hooked function or any subsequent middleware.
 * To cover errors, mongoose passes an error to the callback and/or reject the returned promise. This is an example: ```schema.pre('save', function(next) {
   const err = new Error('something went wrong');
@@ -52,7 +53,7 @@ myDoc.save(function(err) {
   console.log(err.message); // something went wrong
 });
 ```
-**Post Hooks **
+## **Post Hooks **
 * post is executed after the hooked method and all of the pre hooks have completed
 * post can take parameters and if there are at least 2, mongoose assumes the second parameter is a next() to call to trigger the next middleware in the sequence
 Ex. 
