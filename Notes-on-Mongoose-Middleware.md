@@ -1,6 +1,6 @@
 ## My notes on Middleware for future reference
 
-## **Pre & Post Hooks**
+### **Pre & Post Hooks**
 * middleware functions that are passed control during async function execution
 * good for complex validation, removing dependent docs, async defaults, and async tasks that a certain action triggers
 
