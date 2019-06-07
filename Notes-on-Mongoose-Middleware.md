@@ -55,7 +55,8 @@ myDoc.save(function(err) {
 ** Post Hooks **
 * post is executed after the hooked method and all of the pre hooks have completed
 * post can take parameters and if there are at least 2, mongoose assumes the second parameter is a next() to call to trigger the next middleware in the sequence
-Ex. ```
+Ex. 
+```
 // Takes 2 parameters: this is an asynchronous post hook
 schema.post('save', function(doc, next) {
   setTimeout(function() {
