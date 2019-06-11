@@ -29,4 +29,10 @@ This is a vocab list to study for a a personal test on OAuth 2.0 terms.
   - Client secret = SECRET (enough said, know the secret handshake and get in the club, don't know 
     it and denied access, share with a non-member and be banned for life)
 
-
+* ## Authorization
+  - First, get authorization from the user
+  - Second, know the grant types:
+     - Authorization Code
+     - Password
+     - Client Credentials
+     - Implicit
