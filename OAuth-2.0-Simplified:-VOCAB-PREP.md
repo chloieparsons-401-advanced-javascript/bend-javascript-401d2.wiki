@@ -5,7 +5,7 @@ This is a vocab list to study for a a personal test on OAuth 2.0 terms.
 * ## Roles
   - Roles are Client, Resource Server, Authorization Server, Resource Owner
 
-* ### Client: 
+* #### Client: 
   - 3rd party application trying to get access to the user's account
 * ### API: 
   - the resource server is the API server used to access the user's information
