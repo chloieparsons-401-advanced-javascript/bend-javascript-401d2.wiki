@@ -57,4 +57,4 @@ Lastly, we have Z =
   base64UrlEncode(payload),
   secret)
 ```
-A signature has an encoded header, the encoded payload, a (shhh!) secret, the header algorithm, and a signature. The signature proves the message wasn't changed in transmission or delivery and if it was signed with a pricate key, can verify the JWT sender is who they say they are.
+A signature has an encoded header, the encoded payload, a (shhh!) secret, the header algorithm, and a signature. The signature proves the message wasn't changed in transmission or delivery and if it was signed with a private key, can verify the JWT sender is who they say they are.
