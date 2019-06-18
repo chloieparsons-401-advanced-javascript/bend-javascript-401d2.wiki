@@ -76,3 +76,11 @@ listner2 executed.
 1 Listner(s) listening to connection event
 Program Ended.
 ```
+### Bonus Content
+Take this event property and look it up on nodejs.org. Post your thoughts below!
+
+* **emitter.once(eventName, listener)**
+  - Returns the event emitter so it can be chained
+  - Adds a one time listener function to the event named ```eventName```
+  - When ```eventName``` is trigger, the listener is removed and then invoked
+
